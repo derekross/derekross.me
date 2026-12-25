@@ -5,8 +5,8 @@ import { Footer } from "@/components/Footer";
 
 const ServicesPage = () => {
   useSeoMeta({
-    title: 'Services - Derek Ross | Soapbox Developer Relations',
-    description: 'Book Derek Ross to speak, run an AI/Nostr workshop, or consult on decentralized tech — plus the products he builds at Soapbox.',
+    title: 'Services - Derek Ross | Speaking, Workshops, Consulting',
+    description: 'Book Derek Ross to speak, run an AI/Nostr workshop, or consult on decentralized tech — plus the Nostr products he has built and championed.',
     ogImage: 'https://derekross.me/og/services.jpg',
     twitterImage: 'https://derekross.me/og/services.jpg',
   });

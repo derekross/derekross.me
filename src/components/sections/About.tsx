@@ -22,14 +22,14 @@ export function About() {
             The <GradientText>Nostr Evangelist</GradientText>
           </h2>
           <p className="mt-5 text-lg text-muted-foreground">
-            Developer Relations at{" "}
+            Head of Growth and Developer Relations at{" "}
             <a
-              href="https://soapbox.pub"
+              href="https://nostr4.social"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary hover:underline"
             >
-              Soapbox
+              Nostr4
             </a>{" "}
             with 20+ years in tech — turning AI, decentralization, and open
             protocols into ideas anyone can act on.
@@ -50,15 +50,17 @@ export function About() {
                   />
                   <div>
                     <h3 className="font-display text-2xl font-bold">Background</h3>
-                    <p className="text-muted-foreground">Developer Relations at Soapbox</p>
+                    <p className="text-muted-foreground">Head of Growth and Developer Relations at Nostr4</p>
                   </div>
                 </div>
                 <p className="mb-6 leading-relaxed text-muted-foreground">
-                  Derek works in Developer Relations at{" "}
+                  Derek is Head of Growth and Developer Relations at{" "}
+                  <a href="https://nostr4.social" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Nostr4</a>
+                  . Before that, he worked in Developer Relations at{" "}
                   <a href="https://soapbox.pub" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Soapbox</a>
-                  , where he evangelizes{" "}
+                  , where he evangelized{" "}
                   <a href="https://shakespeare.diy" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Shakespeare</a>
-                  {" "}&mdash; an AI-powered app builder that lets anyone create web applications through natural conversation, deployed on decentralized infrastructure powered by the Nostr protocol. He also champions Soapbox&apos;s flagship Nostr social client Ditto and the human-rights activist platform Agora.
+                  {" "}&mdash; an AI-powered app builder that lets anyone create web applications through natural conversation, deployed on decentralized infrastructure powered by the Nostr protocol. He also championed Soapbox&apos;s flagship Nostr social client Ditto and the human-rights activist platform Agora.
                 </p>
                 <p className="mb-6 leading-relaxed text-muted-foreground">
                   With 20+ years of experience in technology, Derek has excelled as a systems administrator, mobile tech journalist, and consultant. He speaks at international Bitcoin and nostr conferences including Nostrica, Nostriga, the Baltic Honeybadger, BTC Prague, and The Bitcoin Conference, covering topics like AI, vibe coding, decentralization, and censorship resistance.
@@ -129,11 +131,7 @@ export function About() {
                     Nostr Fixes <GradientText>Social Media</GradientText>
                   </h3>
                   <p className="mb-6 leading-relaxed text-muted-foreground">
-                    Derek is passionate about using technology to drive global progress. At{" "}
-                    <a href="https://soapbox.pub" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Soapbox</a>
-                    , he works to make decentralized technology accessible to everyone through tools like{" "}
-                    <a href="https://shakespeare.diy" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Shakespeare</a>
-                    . He strongly believes that the nostr protocol can revolutionize social communication by making it more open, transparent, and resistant to censorship.
+                    Derek is passionate about using technology to drive global progress. He works to make decentralized technology accessible to everyone, and he strongly believes that the nostr protocol can revolutionize social communication by making it more open, transparent, and resistant to censorship.
                   </p>
                   <Button variant="outline" onClick={() => navigate('/whynostr')}>
                     Learn About Nostr <ExternalLink className="ml-2 h-4 w-4" />

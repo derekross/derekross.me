@@ -479,14 +479,14 @@ export function Services() {
             Work With a <GradientText>Nostr Insider</GradientText>
           </h2>
           <p className="mt-5 text-lg text-muted-foreground">
-            As Developer Relations at{" "}
+            As Head of Growth and Developer Relations at{" "}
             <a
-              href="https://soapbox.pub"
+              href="https://nostr4.social"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary hover:underline"
             >
-              Soapbox
+              Nostr4
             </a>
             , Derek helps individuals, organizations, and developers understand,
             implement, and win with AI, the nostr protocol, and decentralized
@@ -538,11 +538,11 @@ export function Services() {
         <div className="mb-20">
           <Reveal className="mx-auto mb-12 max-w-3xl text-center">
             <h3 className="font-display text-3xl font-extrabold tracking-tight md:text-4xl">
-              Built at <GradientText>Soapbox</GradientText>
+              From His Time at <GradientText>Soapbox</GradientText>
             </h3>
             <p className="mt-4 text-lg text-muted-foreground">
-              As Developer Relations at Soapbox, Derek champions the freedom-tech
-              products reshaping the decentralized web.
+              Derek previously worked in Developer Relations at Soapbox, where he
+              championed these freedom-tech products.
             </p>
           </Reveal>
 

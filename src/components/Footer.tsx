@@ -86,8 +86,8 @@ export function Footer() {
               <GradientText>Derek Ross</GradientText>
             </h3>
             <p className="text-muted-foreground text-sm leading-relaxed mb-4">
-              Developer Relations at{" "}
-              <a href="https://soapbox.pub" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors underline">Soapbox</a>
+              Head of Growth and Developer Relations at{" "}
+              <a href="https://nostr4.social" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors underline">Nostr4</a>
               . Passionate about AI, decentralization, censorship resistance, and empowering users through open protocols.
             </p>
             <div className="flex space-x-2">
