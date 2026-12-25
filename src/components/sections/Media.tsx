@@ -567,17 +567,16 @@ export function Media() {
                   <div>
                     <Badge className="mb-3 bg-gradient-brand text-white">
                       <Mic className="mr-1 h-3 w-3" />
-                      Derek's Podcast
+                      Past Podcast
                     </Badge>
                     <h3 className="mb-3 font-display text-3xl font-extrabold tracking-tight">
                       Soapbox <GradientText>Sessions</GradientText>
                     </h3>
                     <p className="text-lg text-muted-foreground">
-                      Your weekly dose of all things Nostr + AI. It's our Soapbox
-                      about what's new, what's cool, and what's coming. We make it
-                      easy to understand and keep up with everything happening in
-                      the decentralized world of Nostr and AI as we rebuild the
-                      Internet.
+                      Derek co-hosted this podcast with Heather Larson during his
+                      time at Soapbox. They covered what was new in Nostr and AI
+                      and made it easy to follow. The show has ended, but you can
+                      still listen to past episodes.
                     </p>
                   </div>
                   <Button
@@ -591,7 +590,7 @@ export function Media() {
                     }
                   >
                     <Play className="mr-2 h-4 w-4" />
-                    Listen on Fountain
+                    Listen to Past Episodes
                     <ExternalLink className="ml-2 h-4 w-4" />
                   </Button>
                 </div>

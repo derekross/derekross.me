@@ -5,8 +5,8 @@ import { Footer } from "@/components/Footer";
 
 const AboutPage = () => {
   useSeoMeta({
-    title: 'About Derek Ross - Developer Relations at Soapbox',
-    description: 'Meet Derek Ross — "The Nostr Evangelist" and Developer Relations at Soapbox, turning AI, Bitcoin, and Nostr into ideas anyone can act on.',
+    title: 'About Derek Ross - Head of Growth and Developer Relations at Nostr4',
+    description: 'Meet Derek Ross — "The Nostr Evangelist" and Head of Growth and Developer Relations at Nostr4, turning AI, Bitcoin, and Nostr into ideas anyone can act on.',
     ogImage: 'https://derekross.me/og/about.jpg',
     twitterImage: 'https://derekross.me/og/about.jpg',
   });

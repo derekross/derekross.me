@@ -23,7 +23,7 @@ const BackgroundPage = () => {
 
   useSeoMeta({
     title: 'Background - Derek Ross',
-    description: 'The story of Derek Ross — from building 4M-member communities to evangelizing AI, Bitcoin, and Nostr at Soapbox.',
+    description: 'The story of Derek Ross — from building 4M-member communities to evangelizing AI, Bitcoin, and Nostr as Head of Growth and Developer Relations at Nostr4.',
     ogImage: 'https://derekross.me/og/background.jpg',
     twitterImage: 'https://derekross.me/og/background.jpg',
   });
@@ -78,7 +78,7 @@ const BackgroundPage = () => {
 
             {/* Main Content */}
             <div className="space-y-8">
-              {/* Current Role - Soapbox */}
+              {/* Current Role - Nostr4 */}
               <Reveal>
                 <Card className={glassCard}>
                   <CardContent className="p-8">
@@ -87,16 +87,18 @@ const BackgroundPage = () => {
                         <Rocket className="h-6 w-6" />
                       </div>
                       <div>
-                        <h2 className="font-display mb-2 text-2xl font-bold">Developer Relations at Soapbox</h2>
-                        <p className="text-muted-foreground">Building the future of decentralized social media</p>
+                        <h2 className="font-display mb-2 text-2xl font-bold">Head of Growth and Developer Relations at Nostr4</h2>
+                        <p className="text-muted-foreground">Previously Developer Relations at Soapbox</p>
                       </div>
                     </div>
                     <p className="mb-4 text-base leading-relaxed text-muted-foreground">
-                      Derek works in Developer Relations at{" "}
+                      Derek is Head of Growth and Developer Relations at{" "}
+                      <a href="https://nostr4.social" target="_blank" rel="noopener noreferrer" className="font-medium text-primary hover:underline">Nostr4</a>
+                      . Before that, he worked in Developer Relations at{" "}
                       <a href="https://soapbox.pub" target="_blank" rel="noopener noreferrer" className="font-medium text-primary hover:underline">Soapbox</a>
-                      , a technology company building free and open-source software for decentralized social media. There he evangelizes the Nostr protocol and its ecosystem of tools, with a focus on{" "}
+                      , a technology company building free and open-source software for decentralized social media. There he evangelized the Nostr protocol and its ecosystem of tools, with a focus on{" "}
                       <a href="https://shakespeare.diy" target="_blank" rel="noopener noreferrer" className="font-medium text-primary hover:underline">Shakespeare</a>
-                      {" "}&mdash; an AI-powered app builder that lets anyone create and deploy web applications through natural conversation, entirely on decentralized infrastructure. He also champions{" "}
+                      {" "}&mdash; an AI-powered app builder that lets anyone create and deploy web applications through natural conversation, entirely on decentralized infrastructure. He also championed{" "}
                       <a href="https://ditto.pub" target="_blank" rel="noopener noreferrer" className="font-medium text-primary hover:underline">Ditto</a>
                       , Soapbox's flagship Nostr social client, and{" "}
                       <a href="https://agora.place" target="_blank" rel="noopener noreferrer" className="font-medium text-primary hover:underline">Agora</a>
@@ -160,8 +162,8 @@ const BackgroundPage = () => {
                     <p className="text-base leading-relaxed text-muted-foreground">
                       That deep technical background, paired with his passion for community building, led him to Developer
                       Relations at{" "}
-                      <a href="https://soapbox.pub" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Soapbox</a>
-                      , where he combines hands-on engineering with education and advocacy to advance the Nostr ecosystem and AI-powered development tools.
+                      <a href="https://soapbox.pub" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Soapbox</a>{" "}
+                      and then to Nostr4, combining hands-on engineering with education and advocacy to advance the Nostr ecosystem and AI-powered development tools.
                     </p>
                   </CardContent>
                 </Card>

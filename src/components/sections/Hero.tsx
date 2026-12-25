@@ -39,15 +39,17 @@ export function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
             </span>
-            Developer Relations @{" "}
-            <a
-              href="https://soapbox.pub"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-foreground hover:text-primary transition-colors"
-            >
-              Soapbox
-            </a>
+            <span>
+              Head of Growth and Developer Relations at{" "}
+              <a
+                href="https://nostr4.social"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-foreground hover:text-primary transition-colors"
+              >
+                Nostr4
+              </a>
+            </span>
           </div>
 
           {/* Portrait with gradient ring */}

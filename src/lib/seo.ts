@@ -24,8 +24,8 @@ export const DEREK_PERSON_LD = {
   name: 'Derek Ross',
   url: SITE_URL,
   image: DEFAULT_OG_IMAGE,
-  jobTitle: 'Developer Relations Lead',
-  worksFor: { '@type': 'Organization', name: 'Soapbox', url: 'https://soapbox.pub' },
+  jobTitle: 'Head of Growth and Developer Relations',
+  worksFor: { '@type': 'Organization', name: 'Nostr4', url: 'https://nostr4.social' },
   sameAs: [
     'https://x.com/derekmross',
     'https://linkedin.com/in/derekross',
