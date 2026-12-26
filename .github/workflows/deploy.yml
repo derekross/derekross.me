@@ -51,7 +51,13 @@ jobs:
           remote_user: ${{ secrets.PROD_USER }}
           remote_key: ${{ secrets.PROD_SSH_KEY }}
 
+      # Compares the main bundle's hashed name: Cloudflare rewrites parts of the HTML, so the
+      # page itself never matches byte for byte.
       - name: Check the live site
         run: |
+          bundle="$(grep -oE '/assets/index-[A-Za-z0-9_-]+\.js' dist/index.html | head -1)"
+          test -n "$bundle"
           curl -fsS --retry 5 --retry-all-errors -o live.html "https://derekross.me/?deploy=$GITHUB_SHA"
-          cmp live.html dist/index.html
+          grep -qF "$bundle" live.html
+          curl -fsS --retry 5 --retry-all-errors -o /dev/null "https://derekross.me$bundle"
+          curl -fsS --retry 5 --retry-all-errors -o /dev/null https://derekross.me/.well-known/nostr.json
