@@ -1,0 +1,45 @@
+# Derek Ross
+
+> Keynote speaker, builder, and Head of Growth and Developer Relations at Nostr4. Derek helps people and companies make sense of AI, Bitcoin, and Nostr, and build on open protocols.
+
+Derek is known as "The Nostr Evangelist" and has more than 20 years of experience in technology. He is a founder of Nostr Plebs and is involved in the development of Nostr Nests. Before Nostr4, he worked in Developer Relations at Soapbox. He no longer works there, and the Soapbox Sessions podcast he co-hosted has ended.
+
+He is available for keynotes, panels, workshops, consulting, and podcast or media interviews. To book him, email contact@derekross.me.
+
+## Main pages
+
+- [About](https://derekross.me/about): Who Derek is and what he works on
+- [Services](https://derekross.me/services): Speaking, workshops, training, and consulting, plus projects he has built or championed
+- [Events](https://derekross.me/events): Conferences, panels, and workshops
+- [Media](https://derekross.me/media): Podcasts, interviews, and recorded talks
+- [Background](https://derekross.me/background): Career history
+- [Blog](https://derekross.me/blog): Articles on Nostr, AI, Bitcoin, and decentralization
+- [Contact](https://derekross.me/contact): Ways to reach Derek
+
+## Contact
+
+- Email: contact@derekross.me
+- Nostr address: derekross@grownostr.org
+- Nostr public key: npub1derek7jkw86c57jaqnkwmvqvzdzm3yv2378zwrwgqlwm9qvdhg5qama4zl
+- Lightning address: pay@derekross.me
+- X: https://x.com/derekmross
+- LinkedIn: https://linkedin.com/in/derekross
+- GitHub: https://github.com/derekross
+
+## Guides
+
+- [Why Nostr](https://derekross.me/whynostr): Why Nostr matters
+- [Nostr 101](https://derekross.me/guides/nostr-101): Beginner slide deck on clients, relays, and public keys
+- [How Do I Use Nostr?](https://derekross.me/guides/how-do-i-use-nostr): Getting started with Nostr clients
+- [What is a Nostr Address?](https://derekross.me/guides/what-is-a-nostr-address): How Nostr addresses work for identity verification
+- [What are Relays?](https://derekross.me/guides/what-are-relays): The servers behind Nostr and how they work
+- [What is the Outbox Model?](https://derekross.me/guides/what-is-the-outbox-model): Better relay management and content discovery
+- [What are Zaps?](https://derekross.me/guides/what-are-zaps): Bitcoin payments on Nostr
+- [AI Demystified](https://derekross.me/guides/hccc-ai-demystified): Beginner slide deck on AI and large language models
+- [AI for Small to Medium Businesses](https://derekross.me/guides/ai-smb-shakespeare): Slide deck on using AI and vibe coding at work
+
+## Optional
+
+- [All guides](https://derekross.me/guides): Every guide and slide deck
+- [Article data](https://derekross.me/data/articles.json): Blog article index as JSON (signed Nostr events)
+- [Sitemap](https://derekross.me/sitemap.xml): Every page, including individual articles
