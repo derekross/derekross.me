@@ -1,56 +1,57 @@
-name: Deploy to GitHub Pages
+name: Deploy to nostr01
 
+# Every push to master tests, builds and publishes https://derekross.me.
 on:
-  # Runs on pushes targeting the default branch
   push:
-    branches: ["main"]
-
-  # Allows you to run this workflow manually from the Actions tab
+    branches: [master]
   workflow_dispatch:
 
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
-# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
-# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
-  group: "pages"
+  group: deploy
   cancel-in-progress: false
 
 jobs:
-  # Single deploy job
   deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    # workflow_dispatch can be started from any branch; only master may publish.
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: '22'
           cache: npm
+      - run: npm ci
+      - run: npm test
 
-      - name: Install dependencies and build
-        run: |
-          npm install
-          npm run build
-          cp dist/index.html dist/404.html
+      # SEO_STRICT: stop if no articles could be fetched from the relays, so a bad relay
+      # day cannot delete every article page from the live site.
+      - name: Build (prerendered)
+        run: npm run build:prerender
+        env:
+          SEO_STRICT: '1'
 
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      # The switches matter on this server:
+      # --delete keeps the webroot a mirror of dist/ (bundles are content-hashed);
+      # no -p, plus --omit-dir-times, because the deploy user does not own the webroot;
+      # .well-known/ holds the hand-placed NIP-05 nostr.json, which is in no build.
+      # The key can only upload, and only to this site's folder.
+      - name: Deploy to production server
+        uses: burnett01/rsync-deployments@b8733f9f81fe2d9c29b756e57cd373429be7bae2 # v9
         with:
-          path: dist
+          switches: -rlt --omit-dir-times --delete --exclude='.well-known/'
+          path: dist/
+          remote_path: ${{ secrets.PROD_PATH }}
+          remote_host: ${{ secrets.PROD_HOST }}
+          remote_port: ${{ secrets.PROD_PORT }}
+          remote_user: ${{ secrets.PROD_USER }}
+          remote_key: ${{ secrets.PROD_SSH_KEY }}
 
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Check the live site
+        run: |
+          curl -fsS --retry 5 --retry-all-errors -o live.html "https://derekross.me/?deploy=$GITHUB_SHA"
+          cmp live.html dist/index.html
